@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zidane Mushtaq is a UCL Computer Science student building security tooling, Linux systems demos, and privacy-safe software projects.">
+  <title>Zidane Mushtaq | Security and Software Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-orb orb-a" aria-hidden="true"></div>
+  <div class="background-orb orb-b" aria-hidden="true"></div>
+  <div class="background-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <span class="brand-mark">ZM</span>
+      <span class="brand-copy">
+        <strong>Zidane Mushtaq</strong>
+        <span>UCL Computer Science | security and software</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a class="button button-ghost" href="#" target="_blank" rel="noreferrer" data-config-link="githubUrl">GitHub</a>
+  </header>
+
+  <main id="top">
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">UCL MEng Computer Science | London</p>
+        <h1>I build security tooling, careful demos, and software that explains itself.</h1>
+          <p class="hero-text">
+            I am a UCL Computer Science student focused on application security, Linux systems, and dependable software.
+            Outside coursework I spend time in Hack The Box, TryHackMe, and OffSec-style labs, and I placed 2nd in
+            PorticoCTF 2024. The projects below are the public versions of the work I want my GitHub to represent:
+            security automation, privilege reasoning, retrieval and NLP experimentation, privacy-safe intelligent
+            systems, and clear access-control design.
+          </p>
+
+        <div class="hero-actions">
+          <a class="button" href="#projects">Explore selected work</a>
+          <a class="button button-ghost" href="#" target="_blank" rel="noreferrer" data-config-link="linkedinUrl">LinkedIn</a>
+        </div>
+
+        <div class="stat-row">
+          <article class="stat-card">
+            <span class="stat-number">2nd</span>
+            <span class="stat-label">PorticoCTF 2024 finish</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-number">7</span>
+            <span class="stat-label">Public projects highlighted</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Security certs completed</span>
+          </article>
+        </div>
+      </div>
+
+      <aside class="hero-panel">
+        <div class="panel-topline">
+          <span class="pulse-dot"></span>
+          <span>Current snapshot</span>
+        </div>
+
+        <div class="signal-card">
+          <h2>What I am working on</h2>
+          <ul class="signal-list">
+            <li>Web security, Linux privilege escalation, and Active Directory fundamentals</li>
+            <li>Security workflow automation and documentation that is easy to audit</li>
+            <li>Coursework-inspired systems that are safe to publish publicly</li>
+            <li>Clean GitHub repos with demos, outputs, and readable structure</li>
+          </ul>
+        </div>
+
+        <div class="signal-card">
+          <h2>Public-facing profile</h2>
+          <div class="profile-row">
+            <span class="profile-label">Studying</span>
+            <span>UCL MEng Computer Science</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Focus</span>
+            <span>Application security, systems, ML tooling, and secure software</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Now</span>
+            <span>HTB, THM, OffSec labs, UCL AI Society, Cybersecurity Society</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Links</span>
+            <span class="link-pair">
+              <a href="#" target="_blank" rel="noreferrer" data-config-link="githubUrl">GitHub</a>
+              <a href="#" target="_blank" rel="noreferrer" data-config-link="linkedinUrl">LinkedIn</a>
+            </span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="summary-band reveal" id="about">
+      <article>
+        <h2>How I learn</h2>
+        <p>
+          I learn best by building small systems end to end. That usually means taking a concept from labs or coursework,
+          turning it into something testable, then documenting it cleanly enough that someone else can run it without
+          guessing what I meant.
+        </p>
+      </article>
+      <article>
+        <h2>What I publish</h2>
+        <p>
+          I keep public work deliberately safe: synthetic data where needed, privacy-aware demos, and no personal phone,
+          private email, or anything else that does not belong on a public engineering portfolio.
+        </p>
+      </article>
+      <article>
+        <h2>What this site shows</h2>
+        <p>
+          The four projects here are not random samples. Together they show how I think about scope, risk signals,
+          systems behavior, and user-facing polish across both security and software engineering work.
+        </p>
+      </article>
+    </section>
+
+    <section class="projects-section reveal" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selected public work</p>
+          <h2>Four projects that reflect how I actually work</h2>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Project filters">
+          <button class="filter-chip is-active" type="button" data-filter="all">All</button>
+          <button class="filter-chip" type="button" data-filter="infosec">Infosec</button>
+          <button class="filter-chip" type="button" data-filter="software">Software Engineering</button>
+          <button class="filter-chip" type="button" data-filter="ai">AI</button>
+        </div>
+      </div>
+
+      <p class="section-intro">
+        These projects cover the parts of computing I keep coming back to most: authorized recon, Linux internals,
+        privacy-safe intelligent tooling, access-control-heavy product design, and practical NLP work. Each card opens a
+        short brief with the implementation details that matter most.
+      </p>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="infosec" data-project-id="scopesentry">
+          <div class="card-topline">
+            <span class="category-badge">Infosec</span>
+            <span class="status-badge">Recon and reporting workflow</span>
+          </div>
+          <h3>ScopeSentry</h3>
+          <p>
+            An authorized reconnaissance pipeline that ingests a target scope, runs multi-stage enumeration, and turns raw
+            findings into an evidence-backed HTML report.
+          </p>
+          <div class="tag-row">
+            <span>Python</span>
+            <span>Bash</span>
+            <span>SQLite</span>
+            <span>Reporting</span>
+          </div>
+          <div class="card-actions">
+            <button class="text-button" type="button" data-open-project="scopesentry">Open project brief</button>
+            <a class="text-button" href="https://github.com/zidanefrost/scopesentry" target="_blank" rel="noreferrer">Open repository</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="infosec" data-project-id="pelab">
+          <div class="card-topline">
+            <span class="category-badge">Infosec</span>
+            <span class="status-badge">Linux internals and remediation</span>
+          </div>
+          <h3>PE-Lab</h3>
+          <p>
+            A Linux privilege-escalation scenario explorer and audit-report generator covering SUID, PATH hijacking, cron
+            misconfiguration, and capabilities with remediation guidance.
+          </p>
+          <div class="tag-row">
+            <span>Python</span>
+            <span>Linux</span>
+            <span>Markdown</span>
+            <span>Detection</span>
+          </div>
+          <div class="card-actions">
+            <button class="text-button" type="button" data-open-project="pelab">Open project brief</button>
+            <a class="text-button" href="https://github.com/zidanefrost/pe-lab" target="_blank" rel="noreferrer">Open repository</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="software" data-project-id="cliniclm">
+          <div class="card-topline">
+            <span class="category-badge">Software Engineering</span>
+            <span class="status-badge">Public-safe clinical tooling</span>
+          </div>
+          <h3>ClinicLM Sandbox</h3>
+          <p>
+            A privacy-safe browser-based clinical support demo using synthetic data, retrieval-style case matching, and an
+            evaluation harness to show disciplined ML-flavored engineering.
+          </p>
+          <div class="tag-row">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Evaluation</span>
+          </div>
+          <div class="card-actions">
+            <button class="text-button" type="button" data-open-project="cliniclm">Open project brief</button>
+            <a class="text-button" href="https://github.com/zidanefrost/cliniclm-sandbox" target="_blank" rel="noreferrer">Open repository</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="software" data-project-id="gradeflow">
+          <div class="card-topline">
+            <span class="category-badge">Software Engineering</span>
+            <span class="status-badge">Role-safe workflow design</span>
+          </div>
+          <h3>GradeFlow RBAC</h3>
+          <p>
+            A polished student grade workflow simulator with role-safe views, audit logs, explicit access checks, and a
+            clear interface that demonstrates secure engineering decisions.
+          </p>
+          <div class="tag-row">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Testing</span>
+          </div>
+          <div class="card-actions">
+            <button class="text-button" type="button" data-open-project="gradeflow">Open project brief</button>
+            <a class="text-button" href="https://github.com/zidanefrost/gradeflow-rbac" target="_blank" rel="noreferrer">Open repository</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai" data-project-id="langchainchatbot">
+          <div class="card-topline">
+            <span class="category-badge">AI</span>
+            <span class="status-badge">RAG and retrieval workflows</span>
+          </div>
+          <h3>langchain_chatbot</h3>
+          <p>
+            A self-built retrieval QA chatbot using LangChain, OpenAI, and ChromaDB with a FAISS-backed vector store and
+            a simple terminal interface.
+          </p>
+          <div class="tag-row">
+            <span>LangChain</span>
+            <span>OpenAI</span>
+            <span>ChromaDB</span>
+            <span>FAISS</span>
+          </div>
+          <div class="card-actions">
+            <button class="text-button" type="button" data-open-project="langchainchatbot">Open project brief</button>
+            <a class="text-button" href="https://github.com/zidanefrost/langchain_chatbot" target="_blank" rel="noreferrer">Open repository</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai" data-project-id="socialsentiment">
+          <div class="card-topline">
+            <span class="category-badge">AI</span>
+            <span class="status-badge">Transformers and social NLP</span>
+          </div>
+          <h3>social_sentiment_nlp_project</h3>
+          <p>
+            A tweet sentiment pipeline using SpaCy for tokenization and DistilBERT for classification, with results
+            exported to CSV for quick inspection.
+          </p>
+          <div class="tag-row">
+            <span>Transformers</span>
+            <span>SpaCy</span>
+            <span>DistilBERT</span>
+            <span>Pandas</span>
+          </div>
+          <div class="card-actions">
+            <button class="text-button" type="button" data-open-project="socialsentiment">Open project brief</button>
+            <a class="text-button" href="https://github.com/zidanefrost/social_sentiment_nlp_project" target="_blank" rel="noreferrer">Open repository</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="infosec" data-project-id="basicaudit">
+          <div class="card-topline">
+            <span class="category-badge">Infosec</span>
+            <span class="status-badge">Linux posture checks</span>
+          </div>
+          <h3>basic-security-audit-script</h3>
+          <p>
+            A lightweight Linux security audit script that checks SSH root login, sudo users, open ports,
+            world-writable files, and firewall status for a quick baseline review.
+          </p>
+          <div class="tag-row">
+            <span>Bash</span>
+            <span>Linux</span>
+            <span>Audit</span>
+            <span>Hardening</span>
+          </div>
+          <div class="card-actions">
+            <button class="text-button" type="button" data-open-project="basicaudit">Open project brief</button>
+            <a class="text-button" href="https://github.com/zidanefrost/basic-security-audit-script" target="_blank" rel="noreferrer">Open repository</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Built by Zidane Mushtaq as a public portfolio of security and software work. GitHub and LinkedIn are public here;
+      direct contact details stay private.
+    </p>
+  </footer>
+
+  <dialog class="project-dialog" id="project-dialog">
+    <form method="dialog" class="dialog-shell">
+      <div class="dialog-topline">
+        <div>
+          <p class="eyebrow" id="dialog-category">Project category</p>
+          <h2 id="dialog-title">Project title</h2>
+        </div>
+        <button class="dialog-close" type="submit" aria-label="Close project brief">Close</button>
+      </div>
+
+      <p class="dialog-summary" id="dialog-summary"></p>
+
+      <div class="dialog-grid">
+        <section>
+          <h3>Repository</h3>
+          <p><a id="dialog-repo" class="repo-link" href="#" target="_blank" rel="noreferrer"></a></p>
+        </section>
+        <section>
+          <h3>Core stack</h3>
+          <p id="dialog-stack"></p>
+        </section>
+        <section>
+          <h3>What it shows</h3>
+          <ul id="dialog-proof-list"></ul>
+        </section>
+        <section>
+          <h3>What to look at</h3>
+          <ul id="dialog-readme-list"></ul>
+        </section>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

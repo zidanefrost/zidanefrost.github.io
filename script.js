@@ -1,0 +1,244 @@
+const siteConfig = {
+  githubUrl: "https://github.com/zidanefrost",
+  linkedinUrl: "https://www.linkedin.com/in/zidane-imran-b07574318"
+};
+
+const projectData = {
+  scopesentry: {
+    category: "Infosec",
+    title: "ScopeSentry",
+    summary:
+      "A legal-scope reconnaissance pipeline that collects raw enumeration data and turns it into a cleaner, reviewer-friendly report.",
+    repo: "zidanefrost/scopesentry",
+    repoUrl: "https://github.com/zidanefrost/scopesentry",
+    stack: "Python, fixture-driven scanning, optional live HTTP metadata collection, HTML reporting",
+    proof: [
+      "Security workflow automation instead of one-off command output",
+      "Structured thinking about scope, evidence, and reporting",
+      "A strong bridge between pentesting knowledge and software design"
+    ],
+    readme: [
+      "The fixture-driven CLI pipeline and optional live HTTP mode",
+      "The generated HTML and JSON report outputs in the output folder",
+      "How header gaps and exposed paths are turned into risk signals",
+      "The explicit note that the tool is for authorized targets only"
+    ]
+  },
+  pelab: {
+    category: "Infosec",
+    title: "PE-Lab",
+    summary:
+      "A Linux privilege-escalation scenario explorer and audit generator that models risky local configurations and explains how to detect and remediate them.",
+    repo: "zidanefrost/pe-lab",
+    repoUrl: "https://github.com/zidanefrost/pe-lab",
+    stack: "Python, JSON scenario modeling, Markdown reporting, static scenario explorer",
+    proof: [
+      "Hands-on systems understanding beyond surface-level CTF solving",
+      "Ability to teach and document security concepts clearly",
+      "Awareness of both offensive paths and defensive hardening"
+    ],
+    readme: [
+      "The scenario model covering SUID, cron, PATH hijacking, and capabilities",
+      "The Python auditor that turns those scenarios into a concise report",
+      "The blue-team signal notes paired with each risk pattern",
+      "The static explorer that makes the scenarios easy to browse"
+    ]
+  },
+  cliniclm: {
+    category: "Software Engineering",
+    title: "ClinicLM Sandbox",
+    summary:
+      "A public-safe browser demo using synthetic clinical cases, local heuristic reasoning, and evaluation data so you can present advanced work without exposing sensitive material.",
+    repo: "zidanefrost/cliniclm-sandbox",
+    repoUrl: "https://github.com/zidanefrost/cliniclm-sandbox",
+    stack: "HTML, CSS, JavaScript, synthetic datasets, browser-side retrieval, Python evaluation",
+    proof: [
+      "Thoughtful retrieval and evaluation framing rather than just prompt demos",
+      "A privacy-aware approach to publishing complex technical work",
+      "The ability to convert research-style work into a usable product"
+    ],
+    readme: [
+      "The synthetic case library and bundled evaluation set",
+      "The browser-side reasoning and similarity logic in script.js",
+      "The safety framing that keeps the demo public-safe",
+      "The Python evaluator that checks the urgency predictions"
+    ]
+  },
+  gradeflow: {
+    category: "Software Engineering",
+    title: "GradeFlow RBAC",
+    summary:
+      "A role-based grading workflow demo with local persistence, explicit authorization checks, and a visible audit trail rather than generic CRUD alone.",
+    repo: "zidanefrost/gradeflow-rbac",
+    repoUrl: "https://github.com/zidanefrost/gradeflow-rbac",
+    stack: "HTML, CSS, JavaScript, localStorage state management, authorization logic",
+    proof: [
+      "Role-based workflow delivery with real access control reasoning",
+      "Care around object access, audit logging, and maintainable API design",
+      "A strong software engineering counterpart to the infosec repos"
+    ],
+    readme: [
+      "The role rules for student, lecturer, and admin views",
+      "The audit log and export flow for every grade change",
+      "The local persistence layer that keeps the demo interactive",
+      "How the interface changes when permissions change"
+    ]
+  },
+  langchainchatbot: {
+    category: "AI",
+    title: "langchain_chatbot",
+    summary:
+      "A retrieval-based QA chatbot built during a deeper dive into RAG pipelines, using LangChain, OpenAI, and ChromaDB with a FAISS-backed vector store.",
+    repo: "zidanefrost/langchain_chatbot",
+    repoUrl: "https://github.com/zidanefrost/langchain_chatbot",
+    stack: "Python, LangChain, OpenAI API, ChromaDB, FAISS, terminal CLI",
+    proof: [
+      "Hands-on understanding of retrieval pipelines instead of just calling an LLM endpoint",
+      "Comfort with chunking, embeddings, vector search, and answer generation flow",
+      "Ability to turn AI experimentation into a small usable tool"
+    ],
+    readme: [
+      "How the domain-specific document is split and embedded",
+      "How ChromaDB and the FAISS backend are used for retrieval",
+      "How the terminal QA flow is wired through LangChain",
+      "The setup requirements for running it locally with an API key"
+    ]
+  },
+  socialsentiment: {
+    category: "AI",
+    title: "social_sentiment_nlp_project",
+    summary:
+      "A lightweight social sentiment analysis pipeline that combines SpaCy tokenization with DistilBERT-based classification and CSV export for quick result inspection.",
+    repo: "zidanefrost/social_sentiment_nlp_project",
+    repoUrl: "https://github.com/zidanefrost/social_sentiment_nlp_project",
+    stack: "Python, pandas, transformers, DistilBERT, SpaCy, torch",
+    proof: [
+      "Practical NLP workflow experience beyond toy notebooks",
+      "Comfort combining preprocessing, model inference, and exportable outputs",
+      "A bias toward building compact experiments that still produce usable artifacts"
+    ],
+    readme: [
+      "How tweets are loaded and optionally sampled from CSV",
+      "How SpaCy tokenization is paired with Hugging Face inference",
+      "How the output is exported to tweets_with_sentiment.csv",
+      "What the weekend-project scope was meant to explore"
+    ]
+  },
+  basicaudit: {
+    category: "Infosec",
+    title: "basic-security-audit-script",
+    summary:
+      "A lightweight Linux audit script that checks common baseline security controls such as SSH root login, sudo access, open ports, world-writable files, and firewall status.",
+    repo: "zidanefrost/basic-security-audit-script",
+    repoUrl: "https://github.com/zidanefrost/basic-security-audit-script",
+    stack: "Bash, Linux, permission auditing, firewall checks, local system review",
+    proof: [
+      "A practical approach to baseline host-hardening checks",
+      "Comfort turning Linux security concepts into a quick operational script",
+      "A focus on useful outputs for beginners, students, or small environments"
+    ],
+    readme: [
+      "The checks for SSH root login, sudo users, and open ports",
+      "How world-writable files and UFW status are surfaced",
+      "The simple shell usage and redirection into a results file",
+      "The project scope as a lightweight local security audit"
+    ]
+  }
+};
+
+const revealElements = document.querySelectorAll(".reveal");
+const filterButtons = document.querySelectorAll("[data-filter]");
+const projectCards = document.querySelectorAll(".project-card");
+const projectDialog = document.getElementById("project-dialog");
+
+function applyConfig() {
+  document.querySelectorAll("[data-config-link='githubUrl']").forEach((element) => {
+    element.href = siteConfig.githubUrl;
+  });
+
+  document.querySelectorAll("[data-config-link='linkedinUrl']").forEach((element) => {
+    element.href = siteConfig.linkedinUrl;
+  });
+}
+
+function setFilter(filterValue) {
+  filterButtons.forEach((button) => {
+    button.classList.toggle("is-active", button.dataset.filter === filterValue);
+  });
+
+  projectCards.forEach((card) => {
+    const matches = filterValue === "all" || card.dataset.category === filterValue;
+    card.classList.toggle("is-hidden", !matches);
+  });
+}
+
+function fillList(listElement, items) {
+  listElement.replaceChildren();
+  items.forEach((item) => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    listElement.appendChild(li);
+  });
+}
+
+function openProjectDialog(projectId) {
+  const project = projectData[projectId];
+  if (!project || !projectDialog) {
+    return;
+  }
+
+  document.getElementById("dialog-category").textContent = project.category;
+  document.getElementById("dialog-title").textContent = project.title;
+  document.getElementById("dialog-summary").textContent = project.summary;
+  document.getElementById("dialog-repo").textContent = project.repo;
+  document.getElementById("dialog-repo").href = project.repoUrl;
+  document.getElementById("dialog-stack").textContent = project.stack;
+
+  fillList(document.getElementById("dialog-proof-list"), project.proof);
+  fillList(document.getElementById("dialog-readme-list"), project.readme);
+
+  projectDialog.showModal();
+}
+
+function setupFilters() {
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      setFilter(button.dataset.filter);
+    });
+  });
+}
+
+function setupProjectButtons() {
+  document.querySelectorAll("[data-open-project]").forEach((button) => {
+    button.addEventListener("click", () => {
+      openProjectDialog(button.dataset.openProject);
+    });
+  });
+}
+
+function setupRevealObserver() {
+  if (!("IntersectionObserver" in window)) {
+    revealElements.forEach((element) => element.classList.add("visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  revealElements.forEach((element) => observer.observe(element));
+}
+
+applyConfig();
+setFilter("all");
+setupFilters();
+setupProjectButtons();
+setupRevealObserver();
