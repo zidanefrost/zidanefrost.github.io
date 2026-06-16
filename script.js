@@ -143,6 +143,66 @@ const projectData = {
       "The simple shell usage and redirection into a results file",
       "The project scope as a lightweight local security audit"
     ]
+  },
+  guidecare: {
+    category: "AI",
+    title: "NHS Clinical Decision-Support Pipeline",
+    summary:
+      "An end-to-end ML clinical decision tool built as team leader for UCL IXN, fine-tuning an open-source LLM locally with QLoRA and serving it through a Flask API to assist healthcare professionals.",
+    repo: "R1ch1k/guide-care",
+    repoUrl: "https://github.com/R1ch1k/guide-care",
+    stack: "Python, Hugging Face, QLoRA, Flask, clinical NLP, LLM fine-tuning",
+    proof: [
+      "End-to-end ownership of an ML pipeline from fine-tuning to API deployment",
+      "Applied QLoRA to fine-tune a local LLM under real hardware constraints",
+      "Led a team to deliver a working clinical support tool for UCL IXN"
+    ],
+    readme: [
+      "The QLoRA fine-tuning pipeline and model configuration",
+      "The Flask API that serves clinical decision support responses",
+      "The clinical NLP preprocessing and evaluation workflows",
+      "How the system runs locally without exposing patient data"
+    ]
+  },
+  duobingo: {
+    category: "AI",
+    title: "Duobingo",
+    summary:
+      "A generative UI language-learning app built for the Google GenUI Hackathon, using AI-driven interface generation to power interactive bingo-style vocabulary games.",
+    repo: "IndigoLuksch/Duobingo-GenUI-Hack",
+    repoUrl: "https://github.com/IndigoLuksch/Duobingo-GenUI-Hack",
+    stack: "Generative UI, Google AI APIs, JavaScript, interactive game design",
+    proof: [
+      "Shipped a working product under hackathon time pressure",
+      "Applied generative UI techniques to produce adaptive, AI-generated game interfaces",
+      "Cross-team collaboration for the Google GenUI Hackathon"
+    ],
+    readme: [
+      "The generative UI approach and how the interface is produced dynamically",
+      "How Google AI APIs drive vocabulary content and game generation",
+      "The bingo-style game mechanics and user interaction model",
+      "The hackathon submission structure and demo"
+    ]
+  },
+  gradesmgmt: {
+    category: "Software Engineering",
+    title: "Student Grade Management System",
+    summary:
+      "A UCL coursework project co-developing a full-stack grade management application focused on role-safe API design, CORS configuration, and explicit ID handling to prevent unintended object access.",
+    repo: "UCL coursework — not publicly available",
+    repoUrl: null,
+    stack: "Spring Boot, React, Java, REST API, CORS configuration, role-based access control",
+    proof: [
+      "Role-safe REST endpoint design with explicit authorization at the API level",
+      "Thoughtful CORS configuration and ID handling to prevent object access vulnerabilities",
+      "Full-stack delivery combining a Java Spring Boot backend with a React frontend"
+    ],
+    readme: [
+      "The Spring Boot REST API and role-based authorization model",
+      "How CORS is configured to restrict cross-origin access appropriately",
+      "The explicit ID handling approach that reduces unintended object access risk",
+      "The React frontend and how it integrates with the secured backend"
+    ]
   }
 };
 
@@ -190,8 +250,17 @@ function openProjectDialog(projectId) {
   document.getElementById("dialog-category").textContent = project.category;
   document.getElementById("dialog-title").textContent = project.title;
   document.getElementById("dialog-summary").textContent = project.summary;
-  document.getElementById("dialog-repo").textContent = project.repo;
-  document.getElementById("dialog-repo").href = project.repoUrl;
+  const repoEl = document.getElementById("dialog-repo");
+  repoEl.textContent = project.repo;
+  if (project.repoUrl) {
+    repoEl.href = project.repoUrl;
+    repoEl.style.pointerEvents = "";
+    repoEl.style.opacity = "";
+  } else {
+    repoEl.removeAttribute("href");
+    repoEl.style.pointerEvents = "none";
+    repoEl.style.opacity = "0.5";
+  }
   document.getElementById("dialog-stack").textContent = project.stack;
 
   fillList(document.getElementById("dialog-proof-list"), project.proof);
