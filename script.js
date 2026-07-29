@@ -84,6 +84,26 @@ const projectData = {
       "How the interface changes when permissions change"
     ]
   },
+  roomquest: {
+    category: "AI",
+    title: "RoomQuest",
+    summary:
+      "An AI-powered physical escape-room game that turns photographs of an ordinary room into a timed, story-driven quest with multimodal solution verification.",
+    repo: "zidanefrost/pocket_detective",
+    repoUrl: "https://github.com/zidanefrost/pocket_detective",
+    stack: "React, TypeScript, Node.js, Google GenAI SDK, Gemini multimodal vision, Vercel",
+    proof: [
+      "End-to-end multimodal workflow spanning room analysis, structured clue generation, and photo verification",
+      "A deliberate React state machine connecting AI responses to scoring, timers, retries, and narrative progression",
+      "Production-focused image compression, payload validation, safe API boundaries, and recoverable error handling"
+    ],
+    readme: [
+      "The live room-to-quest flow at pocket-detective.vercel.app",
+      "The structured Gemini schemas for quest generation and solution verification",
+      "The client-side image capture and compression pipeline for mobile-friendly uploads",
+      "The scoring, mission timer, clue timer, host override, and browser narration features"
+    ]
+  },
   langchainchatbot: {
     category: "AI",
     title: "langchain_chatbot",
