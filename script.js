@@ -4,6 +4,26 @@ const siteConfig = {
 };
 
 const projectData = {
+  heartbreak: {
+    category: "Software Engineering",
+    title: "Heartbreak Insurance",
+    summary:
+      "A parametric football-cover prototype that converts TxLINE consensus probabilities into fixed-benefit policies, verifies premium transfers on Solana, and pays automatically when the insured team loses.",
+    repo: "zidanefrost/heartbreak-insurance",
+    repoUrl: "https://github.com/zidanefrost/heartbreak-insurance",
+    stack: "Next.js, React, TypeScript, Node.js, TxLINE API, Solana Web3.js, SSE, Docker, Railway",
+    proof: [
+      "An authenticated official TxLINE adapter for World Cup odds and score snapshots, paired with a clearly labelled deterministic judge replay",
+      "Real Solana devnet premium verification and automatic payout transactions with wallet-bound, memo-linked quotes",
+      "Production-minded exposure limits, short quote validity, persistent policy state, replay safety, and automatic refund paths"
+    ],
+    readme: [
+      "The live purchase-to-payout experience and technical walkthrough on the deployed Railway application",
+      "The TxLINE adapter that normalizes full-match 1X2 probabilities and final score state behind one feed interface",
+      "The auditable premium formula, overround normalization, and server-streamed live repricing",
+      "The Solana trust boundary covering payer, amount, memo, block time, signature reuse, capacity, and settlement"
+    ]
+  },
   scopesentry: {
     category: "Infosec",
     title: "ScopeSentry",

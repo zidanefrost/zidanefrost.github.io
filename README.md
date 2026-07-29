@@ -17,6 +17,7 @@ The site highlights selected public projects across information security, softwa
 - information security tooling and Linux systems work
 - secure software and access-control-heavy product design
 - retrieval, NLP, and privacy-safe AI experiments
+- oracle-backed products and verifiable Solana settlement flows
 
 ## Public Links
 
